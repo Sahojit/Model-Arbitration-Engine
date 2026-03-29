@@ -1,0 +1,1 @@
+{"statusCode": 200, "headers": {"Content-Type": "application/json"}, "body": "{\"prediction\": {\"prediction\": 0, \"confidence\": 0.9285570871688489}, \"model_used\": \"xgboost\", \"input_category\": \"high-education\", \"latency_ms\": 15.33, \"estimated_cost\": 5e-05, \"all_scores\": {\"sklearn\": -1, \"xgboost\": 0.4819, \"bedrock\": -1}}"}

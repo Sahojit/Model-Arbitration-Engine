@@ -367,15 +367,6 @@ The CloudWatch dashboard tracks:
 - [ ] **Multi-region deployment** — Deploy to multiple AWS regions with latency-based routing via Route 53
 - [ ] **Model versioning** — SageMaker Model Registry integration for blue/green model deployments
 
----
-
-## Author
-
-**Sahojit Karmakar**
-
-- GitHub: [github.com/Sahojit](https://github.com/Sahojit)
-- LinkedIn: [linkedin.com/in/sahojit-karmakar-38972b28a](https://linkedin.com/in/sahojit-karmakar-38972b28a)
-- Email: sahojitxd26@gmail.com
 
 ---
 
